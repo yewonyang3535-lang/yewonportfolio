@@ -769,6 +769,7 @@ body {
 
     .resume-columns {
         flex-direction: column;
+        gap: 20px;
     }
 
     .resume-column {
@@ -787,6 +788,7 @@ body {
         color: #ccc;
         margin-bottom: 12px;
         font-size: 0.9rem;
+        white-space: normal;
     }
 
     .header {
@@ -798,8 +800,8 @@ body {
     }
 
     .projects-grid {
-        column-count: 1;
-        gap: 20px;
+        grid-template-columns: 1fr;
+        row-gap: 50px;
     }
 
     .project-card {
@@ -863,7 +865,8 @@ body {
     }
 
     .lightbox-img, .lightbox-video {
-        max-height: 75vh;
+        max-width: 90vw;
+        max-height: 70vh;
     }
 
     .lightbox-nav {
@@ -880,6 +883,18 @@ body {
         top: 15px;
         right: 15px;
         font-size: 2rem;
+    }
+
+    /* AI Tools Mobile Fix */
+    .tools-icon-grid {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* Pricing Mobile Fix */
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 }
 
