@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YEWON | AI Design Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container profile-container">
+            <div class="profile-header">
+                <h1 class="logo">YEWON Portfolio</h1>
+                <p class="subtitle">Selected works & AI design projects</p>
+                
+                <div class="profile-links">
+                    <a href="https://www.threads.net/@des_igner9805" target="_blank" class="social-btn">
+                        <img src="스레드.png" alt="Threads" class="social-icon">
+                        Threads
+                    </a>
+                    <p class="social-cta">Join me on Threads for more daily design news & insights</p>
+                </div>
+            </div>
+            
+            <div class="profile-resume">
+                <div class="resume-columns">
+                    <div class="resume-column">
+                        <h3 class="resume-title">Experience</h3>
+                        <ul class="resume-list">
+                            <li><span class="year">현재</span> <span class="desc">서울과학기술대학교(과기대) 재학 중</span></li>
+                            <li><span class="year">2025~</span> <span class="desc">자동차 운송 디자인학회 클로소</span></li>
+                            <li><span class="year">2025.05~</span> <span class="desc">영어학원 인스타그램 게시물 운영</span></li>
+                            <li><span class="year">2025.04~</span> <span class="desc">홍대 공연 기획 및 마케팅 / 티켓 인쇄 발주</span></li>
+                            <li><span class="year">2025.02~</span> <span class="desc">수학학원 마케팅 팀장</span></li>
+                        </ul>
+                    </div>
+                    <div class="resume-column">
+                        <h3 class="resume-title">Awards</h3>
+                        <ul class="resume-list">
+                            <li><span class="year">2025.12</span> <span class="desc">강남구 AI 영상공모전 수상</span></li>
+                            <li><span class="year">2025.11</span> <span class="desc">과기대 어의문화 예술상 <strong>최우수상</strong></span></li>
+                            <li><span class="year">2025.08</span> <span class="desc">과기대 마스코트 공모전 <strong>최우수상</strong></span></li>
+                            <li><span class="year">2022.12</span> <span class="desc">한국 저작권 협회 영상 공모전 <strong>우수상</strong></span></li>
+                            <li><span class="year">2022.09</span> <span class="desc">산업통상자원부 <strong>장관상</strong></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="projects-grid" id="projects-grid">
+                <!-- Project thumbnails injected via JS -->
+            </div>
+
+            <div class="section-divider">
+                <span>Lecture & Others</span>
+            </div>
+
+            <div class="lectures-grid" id="lectures-grid">
+                <!-- Lecture thumbnails injected via JS -->
+            </div>
+        </div>
+    </main>
+
+    <!-- AI Tools Section -->
+    <section class="tools-section">
+        <div class="container">
+            <div class="tools-content">
+                <div class="tools-text">
+                    <h2>AI Tools<br>I Can Use.</h2>
+                </div>
+                <div class="tools-icon-grid">
+                    <div class="tool-app"><img src="https://framerusercontent.com/images/k7o8m8m8M8M8M8M8.png" alt="Vizcom"><span>Vizcom</span></div>
+                    <div class="tool-app"><img src="https://framerusercontent.com/images/k7o8m8m8M8M8M8M8.png" alt="Midjourney"><span>Midjourney</span></div>
+                    <div class="tool-app"><img src="https://framerusercontent.com/images/k7o8m8m8M8M8M8M8.png" alt="ChatGPT"><span>ChatGPT</span></div>
+                    <div class="tool-app"><img src="https://framerusercontent.com/images/k7o8m8m8M8M8M8M8.png" alt="Adobe Firefly"><span>Firefly</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 YEWON. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Overlay -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+        <div class="lightbox-content">
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <div class="lightbox-image-container">
+                <div class="lightbox-loader" id="lightbox-loader"></div>
+                <img src="" alt="Expanded view" class="lightbox-img" id="lightbox-img" loading="lazy">
+                <video src="" class="lightbox-video" id="lightbox-video" controls autoplay loop playsinline preload="metadata"></video>
+                <div class="lightbox-counter" id="lightbox-counter">1 / 10</div>
+            </div>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
