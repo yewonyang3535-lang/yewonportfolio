@@ -17,7 +17,8 @@ def optimize_images():
         '디오퍼스': 'opus',
         '퀀텀': 'quantum',
         '패션': 'fashion',
-        '메디힐': 'mediheal'
+        '메디힐': 'mediheal',
+        '필라테스 모빌리티': 'pilates'
     }
     
     if not os.path.exists(output_base):

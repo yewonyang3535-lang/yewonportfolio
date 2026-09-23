@@ -1,6 +1,29 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Project Data
     const mainProjects = {
+        "Pilates Mobility": {
+            title: "Pilates Mobility",
+            description: "A visionary future mobility project designed for wellness and seamless Pilates movements on the go. Developed through a 200% Vizcom AI-driven workflow from initial sketch to final renderings without conventional 3D modeling.",
+            award: false,
+            featured: true,
+            images: [
+                'optimized/pilates-mobility/pilates_01.webp',
+                '필라테스 모빌리티/0.mp4',
+                'optimized/pilates-mobility/pilates_02.webp',
+                'optimized/pilates-mobility/pilates_03.webp',
+                'optimized/pilates-mobility/pilates_04.webp',
+                'optimized/pilates-mobility/pilates_05.webp',
+                'optimized/pilates-mobility/pilates_06.webp',
+                'optimized/pilates-mobility/pilates_07.webp',
+                'optimized/pilates-mobility/pilates_08.webp',
+                'optimized/pilates-mobility/pilates_09.webp',
+                'optimized/pilates-mobility/pilates_10.webp',
+                'optimized/pilates-mobility/pilates_11.webp',
+                'optimized/pilates-mobility/pilates_12.webp',
+                'optimized/pilates-mobility/pilates_13.webp',
+                'optimized/pilates-mobility/pilates_14.webp'
+            ]
+        },
         "Volvo": {
             title: "Volvo Stellaris",
             description: "Volvo Internship Competition. An initiative to build an end-to-end workflow entirely in Vizcom without conventional modeling. Successfully utilized AI for 3D modeling and completed final renderings within an accelerated two-week timeframe.",
