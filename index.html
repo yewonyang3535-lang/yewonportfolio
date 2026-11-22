@@ -1,142 +1,194 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Designer Portfolio</title>
-    
-    <!-- Open Graph / Social Media Sharing -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="YEWON | AI Design Portfolio">
-    <meta property="og:description" content="Selected works & AI design projects by YEWON">
-    <meta property="og:image" content="optimized/interior/interior_01.webp">
-    <meta property="og:url" content="https://soft-narwhal-7b67c2.netlify.app">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YEWON — AI Design Portfolio</title>
+  <meta name="description" content="Selected works & AI design projects by YEWON — mobility, interior, AI film and character design.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="YEWON | AI Design Portfolio">
+  <meta property="og:description" content="Selected works & AI design projects by YEWON">
+  <meta property="og:image" content="optimized/pilates-mobility/pilates_01.webp">
+  <meta property="og:url" content="https://soft-narwhal-7b67c2.netlify.app">
+  <meta name="theme-color" content="#04070b">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..800&family=Manrope:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <div class="edit-mode-indicator">✏️ Edit Mode Active (Press 'E' to exit)</div>
+  <!-- custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"><span class="cursor-label">View</span></div>
+  </div>
 
-    <header class="header">
-        <div class="container profile-container">
-            <div class="profile-header">
-                <h1 class="logo">YEWON Portfolio</h1>
-                <p class="subtitle">Selected works & AI design projects</p>
-                
-                <div class="profile-links">
-                    <a href="https://www.threads.net/@des_igner9805" target="_blank" class="social-btn">
-                        <img src="스레드.png" alt="Threads" class="social-icon">
-                        Threads
-                    </a>
-                    <p class="social-cta">Join me on Threads for more daily design news & insights</p>
-                </div>
-            </div>
-            
-            <div class="profile-resume">
-                <div class="resume-columns">
-                    <div class="resume-column">
-                        <h3 class="resume-title">Experience</h3>
-                        <ul class="resume-list">
-                            <li><span class="year">현재</span> <span class="desc">서울과학기술대학교(과기대) 재학 중</span></li>
-                            <li><span class="year">2025~</span> <span class="desc">자동차 운송 디자인학회 클로소</span></li>
-                            <li><span class="year">2025.05~</span> <span class="desc">영어학원 인스타그램 게시물 운영</span></li>
-                            <li><span class="year">2025.04~</span> <span class="desc">홍대 공연 기획 및 마케팅 / 티켓 인쇄 발주</span></li>
-                            <li><span class="year">2025.02~</span> <span class="desc">수학학원 마케팅 팀장</span></li>
-                        </ul>
-                    </div>
-                    <div class="resume-column">
-                        <h3 class="resume-title">Awards</h3>
-                        <ul class="resume-list">
-                            <li><span class="year">2025.12</span> <span class="desc">강남구 AI 영상공모전 수상</span></li>
-                            <li><span class="year">2025.11</span> <span class="desc">과기대 어의문화 예술상 <strong>최우수상</strong></span></li>
-                            <li><span class="year">2025.08</span> <span class="desc">과기대 마스코트 공모전 <strong>최우수상</strong></span></li>
-                            <li><span class="year">2022.12</span> <span class="desc">한국 저작권 협회 영상 공모전 <strong>우수상</strong></span></li>
-                            <li><span class="year">2022.09</span> <span class="desc">산업통상자원부 <strong>장관상</strong></span></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+  <!-- nav -->
+  <header class="nav">
+    <a href="#top" class="nav-logo" data-hover>YEWON<span>®</span></a>
+    <nav class="nav-links">
+      <a href="#works" data-hover>Works</a>
+      <a href="#index" data-hover>Index</a>
+      <a href="#about" data-hover>About</a>
+      <a href="https://www.threads.net/@des_igner9805" target="_blank" rel="noopener" data-hover>Threads ↗</a>
+    </nav>
+  </header>
 
-    <main class="main-content">
-        <!-- Featured Section (Black Background) -->
-        <section class="featured-section">
-            <div class="container">
-                <div class="featured-header reveal">
-                    <h2 class="featured-main-title">200% Vizcom Synergy:<br>Full AI-Powered Design Process</h2>
-                    <p class="featured-subtitle">An end-to-end workflow utilizing Vizcom at 200% throughout the entire design process.</p>
-                </div>
-                <div class="projects-grid" id="featured-grid">
-                    <!-- Featured projects injected via JS -->
-                </div>
-            </div>
-        </section>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <canvas class="hero-aurora" id="aurora"></canvas>
+    <canvas class="hero-field" id="field"></canvas>
+    <div class="hero-grain" aria-hidden="true"></div>
 
-        <!-- Regular Projects Section -->
-        <div class="container" style="padding-top: 100px;">
-            <div class="projects-grid" id="projects-grid">
-                <!-- Regular projects injected via JS -->
-            </div>
-
-        </div>
-    </main>
-
-    <section class="lectures-section reveal">
-        <div class="container">
-            <div class="section-divider" style="margin-bottom: 40px;">
-                <h2 style="font-size: 2rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 8px;">Tutoring & Lectures</h2>
-                <p style="color: var(--text-muted); margin-bottom: 40px;">Educational content and teaching experiences</p>
-            </div>
-            <div class="projects-grid" id="lectures-grid">
-                <!-- Lecture thumbnails injected via JS -->
-            </div>
-        </div>
-    </section>
-
-    </section>
-
-    <!-- AI Tools Section -->
-    <section class="tools-section">
-        <div class="container">
-            <div class="tools-content">
-                <div class="tools-text">
-                    <h2>AI Tools<br>I Can Use.</h2>
-                </div>
-                <div class="tools-icon-grid">
-                    <div class="tool-app"><img src="tools/1.png" alt="AI Tool 1" loading="lazy"></div>
-                    <div class="tool-app"><img src="tools/2.png" alt="AI Tool 2" loading="lazy"></div>
-                    <div class="tool-app"><img src="tools/3.png" alt="AI Tool 3" loading="lazy"></div>
-                    <div class="tool-app"><img src="tools/4.png" alt="AI Tool 4" loading="lazy"></div>
-                    <div class="tool-app"><img src="tools/5.png" alt="AI Tool 5" loading="lazy"></div>
-                    <div class="tool-app"><img src="tools/6.png" alt="AI Tool 6" loading="lazy"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lightbox Overlay -->
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
-        <div class="lightbox-content">
-            <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
-            </button>
-            <div class="lightbox-image-container">
-                <div class="lightbox-loader" id="lightbox-loader"></div>
-                <img src="" alt="Expanded view" class="lightbox-img" id="lightbox-img" loading="lazy">
-                <video src="" class="lightbox-video" id="lightbox-video" controls autoplay loop playsinline preload="metadata"></video>
-                <div class="lightbox-counter" id="lightbox-counter">1 / 10</div>
-            </div>
-            <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
-            </button>
-        </div>
+    <div class="hero-inner" id="heroInner">
+      <p class="hero-kicker"><span class="dot"></span> Portfolio — Volume 2026</p>
+      <h1 class="hero-title" id="heroTitle" aria-label="YEWON">YEWON</h1>
+      <div class="hero-meta">
+        <p>AI Designer<br>Mobility · Interior · Motion</p>
+        <p class="hero-meta-right">Vizcom-native workflow<br>from sketch to film</p>
+      </div>
     </div>
 
-    <script src="script.js"></script>
+    <div class="hero-foot">
+      <span class="hero-coord" id="heroCoord">X 0000 · Y 0000</span>
+      <a href="#works" class="hero-scroll" data-hover>
+        <span>Scroll to explore</span>
+        <i></i>
+      </a>
+      <span class="hero-count">15 Projects</span>
+    </div>
+  </section>
+
+  <!-- WORKS : 3D stack -->
+  <section class="works" id="works">
+    <div class="works-head">
+      <p class="eyebrow">( Selected Works )</p>
+      <p class="works-hint">마우스를 좌우로 움직여 탐색하고, 클릭해서 프로젝트를 열어보세요</p>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="stage-track" id="track"></div>
+    </div>
+
+    <div class="works-info">
+      <div class="works-num"><span id="curNum">01</span><em>/ <span id="totalNum">15</span></em></div>
+      <div class="works-title-wrap">
+        <h2 class="works-title" id="curTitle">Pilates Mobility</h2>
+        <p class="works-tag" id="curTag">Mobility · Vizcom</p>
+      </div>
+      <button class="works-open" id="curOpen" data-hover>Open project <span>→</span></button>
+    </div>
+
+    <div class="scrubber" id="scrubber" aria-hidden="true">
+      <div class="scrubber-fill" id="scrubFill"></div>
+    </div>
+  </section>
+
+  <!-- INDEX : list with floating preview -->
+  <section class="index" id="index">
+    <div class="index-head">
+      <p class="eyebrow">( Index )</p>
+      <h2 class="section-title">All projects</h2>
+    </div>
+    <ul class="index-list" id="indexList"></ul>
+    <div class="index-float" id="indexFloat" aria-hidden="true"><img alt=""></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-intro">
+        <p class="eyebrow">( About )</p>
+        <h2 class="about-statement">
+          AI를 도구가 아닌 <em>디자인 언어</em>로 다룹니다.
+          스케치에서 렌더링, 그리고 영상까지 — 모델링 없이 완성하는 워크플로우를 연구합니다.
+        </h2>
+        <a href="https://www.threads.net/@des_igner9805" target="_blank" rel="noopener" class="pill" data-hover>
+          <img src="스레드.png" alt=""> Follow on Threads
+        </a>
+      </div>
+
+      <div class="about-cols">
+        <div>
+          <h3 class="col-title">Experience</h3>
+          <ul class="cv">
+            <li><span>현재</span>서울과학기술대학교 재학 중</li>
+            <li><span>2025~</span>자동차 운송 디자인학회 클로소</li>
+            <li><span>2025.05~</span>영어학원 인스타그램 게시물 운영</li>
+            <li><span>2025.04~</span>홍대 공연 기획 및 마케팅 / 티켓 인쇄 발주</li>
+            <li><span>2025.02~</span>수학학원 마케팅 팀장</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="col-title">Awards</h3>
+          <ul class="cv">
+            <li><span>2025.12</span>강남구 AI 영상공모전 수상</li>
+            <li><span>2025.11</span>과기대 어의문화 예술상 <b>최우수상</b></li>
+            <li><span>2025.08</span>과기대 마스코트 공모전 <b>최우수상</b></li>
+            <li><span>2022.12</span>한국 저작권 협회 영상 공모전 <b>우수상</b></li>
+            <li><span>2022.09</span>산업통상자원부 <b>장관상</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tools">
+      <h3 class="col-title">AI Tools I Can Use</h3>
+      <div class="tools-row">
+        <img src="tools/1.png" alt="AI tool" loading="lazy">
+        <img src="tools/2.png" alt="AI tool" loading="lazy">
+        <img src="tools/3.png" alt="AI tool" loading="lazy">
+        <img src="tools/4.png" alt="AI tool" loading="lazy">
+        <img src="tools/5.png" alt="AI tool" loading="lazy">
+        <img src="tools/6.png" alt="AI tool" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <canvas class="footer-glow" id="footerGlow"></canvas>
+    <p class="eyebrow">( Contact )</p>
+    <a href="https://www.threads.net/@des_igner9805" target="_blank" rel="noopener" class="footer-big" data-hover>Let's create<br><em>something new.</em></a>
+    <div class="footer-bar">
+      <span>© 2026 YEWON</span>
+      <a href="classic.html" data-hover>Classic view</a>
+      <a href="#top" data-hover>Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- VIEWER -->
+  <div class="viewer" id="viewer" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="viewer-bg"></div>
+    <div class="viewer-top">
+      <div>
+        <p class="viewer-tag" id="vTag"></p>
+        <h3 class="viewer-title" id="vTitle"></h3>
+      </div>
+      <button class="viewer-close" id="vClose" aria-label="Close" data-hover>Close <span>✕</span></button>
+    </div>
+
+    <div class="viewer-main">
+      <button class="viewer-nav prev" id="vPrev" aria-label="Previous" data-hover>←</button>
+      <div class="viewer-media" id="vMedia">
+        <div class="viewer-loader"></div>
+        <img id="vImg" alt="">
+        <video id="vVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <button class="viewer-nav next" id="vNext" aria-label="Next" data-hover>→</button>
+    </div>
+
+    <div class="viewer-bottom">
+      <p class="viewer-desc" id="vDesc"></p>
+      <div class="viewer-side">
+        <span class="viewer-count" id="vCount">1 / 1</span>
+        <div class="viewer-thumbs" id="vThumbs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/site.js"></script>
 </body>
 </html>
